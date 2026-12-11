@@ -1,6 +1,6 @@
-# EscaBlind — Guidage audio et haptique pour l'escalade
+# EscaBlind : guidage audio et haptique pour l'escalade
 
-> Projet de terminale (septembre 2023 – juin 2024), équipe de 4 : aider une personne malvoyante à grimper en autonomie sur un mur d'escalade, guidée par la voix et les vibrations.
+> Projet de terminale (septembre 2023 - juin 2024), équipe de 4 : aider une personne malvoyante à grimper en autonomie sur un mur d'escalade, guidée par la voix et les vibrations.
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
