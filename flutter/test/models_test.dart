@@ -6,21 +6,21 @@ import 'package:escablind/models/climbing_route.dart';
 void main() {
   group('PozyxPosition.distanceTo', () {
     test('distance nulle vers le même point', () {
-      const position = PozyxPosition(
+      final position = PozyxPosition(
         x: 120, y: 80, z: 150, timestamp: _dateFixe,
       );
       expect(position.distanceTo(120, 80, 150), 0.0);
     });
 
     test('distance 3-4-5 dans le plan', () {
-      const position = PozyxPosition(
+      final position = PozyxPosition(
         x: 0, y: 0, z: 0, timestamp: _dateFixe,
       );
       expect(position.distanceTo(3, 4, 0), 5.0);
     });
 
     test('distance 3D vers l origine', () {
-      const position = PozyxPosition(
+      final position = PozyxPosition(
         x: 120, y: 80, z: 150, timestamp: _dateFixe,
       );
       // racine(120² + 80² + 150²) = racine(43300) = 208.09 environ
@@ -134,4 +134,4 @@ void main() {
   });
 }
 
-const _dateFixe = DateTime(2026, 1, 1);
+final _dateFixe = DateTime(2026, 1, 1);
