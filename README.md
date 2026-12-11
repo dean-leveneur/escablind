@@ -32,6 +32,17 @@ flutter/
 └── pubspec.yaml               # Dépendances : flutter_blue_plus, flutter_tts, provider
 ```
 
+## Tests
+
+Tests unitaires Flutter dans `flutter/test/` : distance 3D et parsing des trames Pozyx, parsing des messages Arduino (#POS_UWB, #VIB, #STAT, #ERR), sérialisation JSON des prises et comptage des voies. Le firmware Arduino et la connexion BLE ne sont pas couverts (ils demandent du matériel).
+
+```bash
+cd flutter
+flutter test
+```
+
+Les tests sont aussi lancés automatiquement à chaque push (GitHub Actions, `.github/workflows/ci.yml`).
+
 ## Résultat
 
 Le prototype d'origine a été testé sur un mur d'escalade : guidage vocal et haptique validé en conditions réelles, avec un grimpeur guidé sans assistance humaine permanente.
